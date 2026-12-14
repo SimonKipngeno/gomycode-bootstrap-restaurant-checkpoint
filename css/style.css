@@ -1,0 +1,36 @@
+.wrapper {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 1400px;
+  border: solid black;
+}
+.hero-section {
+  background-image: url("../images/my\ hero-img.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 80vh;
+  position: relative;
+}
+.content {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  top: 40%;
+  left: 30%;
+}
+
+.color {
+  background-color: orange;
+}
+.display {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  align-items: center;
+}
+.link {
+  text-decoration: none;
+  color: inherit;
+}
